@@ -58,3 +58,17 @@ Sync readiness is the percentage of records marked SYNCED. Approval updates the 
 Search and filter the table, select a row to view its details, or approve a pending record. The dashboard refreshes every 15 seconds when auto-refresh is on. If the API becomes unavailable, the dashboard keeps the last loaded data and offers a Retry button.
 
 The screenshots folder contains the dashboard, detail drawer and offline warning.
+
+## Screenshots
+
+### Dashboard
+
+![Sync Operations Cockpit dashboard](screenshots/01-dashboard.png)
+
+### Record details
+
+![Record detail drawer](screenshots/02-detail-modal.png)
+
+### Offline mode
+
+![Dashboard with offline warning and Retry button](screenshots/03-offline-banner.png)
